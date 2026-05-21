@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Project documentation (internal files not for repository)
+project specifications.md
+PROJECT_STATUS.md
+KNOWLEDGE_BASE.md
